@@ -15,8 +15,8 @@ examgen.pdf: ../makefiles/exam.tex
 examgen.pdf: didactic.sty
 examgen.pdf: dasak-150604.pdf
 
-examgen.tex: ../src/examgen/init.tex
-init.py: ../src/examgen/__init__.py
+examgen.tex: ../src/dbexamgen/init.tex
+init.py: ../src/dbexamgen/__init__.py
 
 examgen.tex init.py:
 	${LN} $< $@

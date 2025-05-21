@@ -1,6 +1,6 @@
 SUBDIR_GOALS=all clean distclean
 
-SUBDIR+=	src/examgen
+SUBDIR+=	src/dbexamgen
 SUBDIR+=	doc
 
 version=$(shell sed -n 's/^ *version *= *\"\([^\"]\+\)\"/\1/p' pyproject.toml)
@@ -14,8 +14,7 @@ publish: all
 	poetry publish
 	git push
 	gh release create -t v${version} v${version} \
-		doc/kthutils.pdf \
-		src/kthutils/restlabb.sh src/kthutils/restlabbsetup.sh
+		doc/examgen.pdf
 
 
 .PHONY: clean distclean

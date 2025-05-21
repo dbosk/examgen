@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "dbexamgen"
-version = "4.0"
+version = "4.1"
 description = "An exam generator"
 authors = ["Daniel Bosk"]
 license = "MIT"
@@ -9,7 +9,7 @@ repository = "https://github.com/dbosk/examgen"
 keywords = ["exam", "generator", "examgen", "LaTeX"]
 
 [tool.poetry.scripts]
-examgen = "examgen:main"
+examgen = "dbexamgen:main"
 
 [tool.poetry.urls]
 "Bug Tracker" = "https://github.com/dbosk/examgen/issues"
