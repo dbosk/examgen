@@ -51,6 +51,9 @@
   maxbibnames=99,
 ]{biblatex}
 \addbibresource{examgen.bib}
+% The exam.mk chapter is \input from the makefiles submodule and cites
+% from that submodule's own bibliography.
+\addbibresource{../makefiles/exam.bib}
 
 \usepackage{didactic}
 \usepackage[colorlinks]{hyperref}
